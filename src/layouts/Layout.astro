@@ -1,0 +1,63 @@
+---
+import '../styles/global.css'
+interface Props {
+	title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content="Build eco-smart applications instantly with AI-powered tools. Transform your ideas into sustainable solutions." />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+		<title>{title}</title>
+	</head>
+	<body class="overflow-x-hidden">
+		<slot />
+		<script>
+			// Smooth scroll reveal animations
+			const observerOptions = {
+				threshold: 0.1,
+				rootMargin: '0px 0px -50px 0px'
+			};
+
+			const observer = new IntersectionObserver((entries) => {
+				entries.forEach(entry => {
+					if (entry.isIntersecting) {
+						entry.target.classList.add('animate-in');
+					}
+				});
+			}, observerOptions);
+
+			// Observe all elements with scroll-reveal class
+			document.addEventListener('DOMContentLoaded', () => {
+				const elements = document.querySelectorAll('.scroll-reveal');
+				elements.forEach(el => observer.observe(el));
+
+				// Parallax effect for hero background
+				const heroBackground = document.querySelector('.hero-bg');
+				if (heroBackground) {
+					window.addEventListener('scroll', () => {
+						const scrolled = window.pageYOffset;
+						const rate = scrolled * -0.5;
+						heroBackground.style.transform = `translateY(${rate}px)`;
+					});
+				}
+
+				// Floating animation for feature cards
+				const featureCards = document.querySelectorAll('.feature-card');
+				featureCards.forEach((card, index) => {
+					card.style.animationDelay = `${index * 0.2}s`;
+				});
+			});
+		</script>
+	</body>
+</html>

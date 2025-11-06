@@ -1,0 +1,139 @@
+---
+---
+
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-emerald-50 via-teal-50 to-cyan-50">
+  <!-- Animated Background -->
+  <div class="hero-bg absolute inset-0 opacity-30">
+    <div class="absolute top-20 left-10 w-72 h-72 bg-emerald-200 rounded-full mix-blend-multiply filter blur-xl animate-blob"></div>
+    <div class="absolute top-40 right-10 w-72 h-72 bg-teal-200 rounded-full mix-blend-multiply filter blur-xl animate-blob animation-delay-2000"></div>
+    <div class="absolute -bottom-8 left-20 w-72 h-72 bg-cyan-200 rounded-full mix-blend-multiply filter blur-xl animate-blob animation-delay-4000"></div>
+  </div>
+
+  <!-- Floating Elements -->
+  <div class="absolute inset-0 overflow-hidden pointer-events-none">
+    <div class="absolute top-1/4 left-1/4 w-4 h-4 bg-emerald-400 rounded-full animate-float"></div>
+    <div class="absolute top-1/3 right-1/4 w-6 h-6 bg-teal-400 rounded-full animate-float-delayed"></div>
+    <div class="absolute bottom-1/4 left-1/3 w-3 h-3 bg-cyan-400 rounded-full animate-float-slow"></div>
+    <div class="absolute top-1/2 right-1/3 w-5 h-5 bg-emerald-300 rounded-full animate-float"></div>
+  </div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <!-- Main Content -->
+    <div class="scroll-reveal opacity-0 translate-y-8 transition-all duration-1000 ease-out">
+      <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold mb-8 leading-tight">
+        <span class="bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 bg-clip-text text-transparent font-playfair">
+          EcoSmart AI
+        </span>
+      </h1>
+      
+      <p class="text-xl md:text-2xl lg:text-3xl text-gray-700 mb-6 max-w-4xl mx-auto leading-relaxed font-light">
+        Transform your ideas into <span class="font-semibold text-emerald-700">sustainable solutions</span> with AI-powered tools that build eco-smart applications instantly
+      </p>
+      
+      <p class="text-lg md:text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
+        Join thousands of developers creating a greener future through intelligent, environmentally-conscious applications
+      </p>
+
+      <!-- CTA Button -->
+      <div class="flex flex-col sm:flex-row gap-6 justify-center items-center mb-16">
+        <button 
+          data-name="start-building-button" 
+          data-description="Primary call-to-action button to begin building eco-smart apps"
+          class="group relative px-12 py-5 bg-gradient-to-r from-emerald-600 to-teal-600 text-white text-xl font-semibold rounded-2xl shadow-2xl hover:shadow-emerald-500/25 transform hover:scale-105 transition-all duration-300 ease-out overflow-hidden"
+        >
+          <span class="relative z-10 flex items-center gap-3">
+            Start Building
+            <svg class="w-6 h-6 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+            </svg>
+          </span>
+          <div class="absolute inset-0 bg-gradient-to-r from-teal-600 to-cyan-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+        </button>
+        
+        <button 
+          data-name="watch-demo-button" 
+          data-description="Secondary button to watch product demonstration"
+          class="flex items-center gap-3 px-8 py-5 text-emerald-700 text-lg font-medium hover:text-emerald-800 transition-colors duration-300"
+        >
+          <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-shadow duration-300">
+            <svg class="w-5 h-5 text-emerald-600" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </div>
+          Watch Demo
+        </button>
+      </div>
+    </div>
+
+    <!-- AI + Nature Illustration -->
+    <div class="scroll-reveal opacity-0 translate-y-12 transition-all duration-1200 ease-out delay-300">
+      <div class="relative max-w-4xl mx-auto">
+        <!-- Central AI Brain -->
+        <div class="relative z-20 mx-auto w-48 h-48 md:w-64 md:h-64 bg-gradient-to-br from-emerald-400 to-teal-500 rounded-full flex items-center justify-center shadow-2xl animate-pulse-slow">
+          <div class="w-32 h-32 md:w-40 md:h-40 bg-white rounded-full flex items-center justify-center">
+            <svg class="w-16 h-16 md:w-20 md:h-20 text-emerald-600" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Orbiting Nature Elements -->
+        <div class="absolute inset-0 animate-spin-slow">
+          <!-- Leaf 1 -->
+          <div class="absolute top-8 left-1/2 transform -translate-x-1/2 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-lg">
+            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z"/>
+            </svg>
+          </div>
+          
+          <!-- Tree -->
+          <div class="absolute top-1/2 right-8 transform -translate-y-1/2 w-16 h-16 bg-emerald-600 rounded-full flex items-center justify-center shadow-lg">
+            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12,2L13.09,8.26L22,9L17.5,13.74L18.18,22.5L12,19.77L5.82,22.5L6.5,13.74L2,9L10.91,8.26L12,2M12,15.4L16.15,17.77L15.5,12.9L19.46,9.5L14.5,9.13L12,4.8L9.5,9.13L4.54,9.5L8.5,12.9L7.85,17.77L12,15.4Z"/>
+            </svg>
+          </div>
+          
+          <!-- Recycle -->
+          <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 w-16 h-16 bg-teal-500 rounded-full flex items-center justify-center shadow-lg">
+            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M21.82,15.42L19.32,19.75C18.83,20.61 17.92,21.06 17,21.06H15C14.09,21.06 13.18,20.61 12.68,19.75L11.5,17.67L12.5,16.33L13.68,18.42C13.93,18.87 14.46,19.06 15,19.06H17C17.54,19.06 18.07,18.87 18.32,18.42L20.82,14.08L21.82,15.42M17.18,8.58L19.68,4.25C20.17,3.39 20.17,2.28 19.68,1.42C19.18,0.56 18.27,0.11 17.36,0.11H12.64C11.73,0.11 10.82,0.56 10.32,1.42L8.82,4.08L7.82,2.75L9.32,0.08C10.07,-1.31 11.64,-2 13.36,-2H18.64C20.36,-2 21.93,-1.31 22.68,0.08C23.43,1.47 23.43,3.19 22.68,4.58L20.18,8.92L17.18,8.58M8.5,16.33L9.68,18.42C9.93,18.87 10.46,19.06 11,19.06H13C13.54,19.06 14.07,18.87 14.32,18.42L15.82,15.75L16.82,17.08L15.32,19.75C14.82,20.61 13.91,21.06 13,21.06H11C10.09,21.06 9.18,20.61 8.68,19.75L6.18,15.42L7.18,14.08L8.5,16.33Z"/>
+            </svg>
+          </div>
+          
+          <!-- Solar Panel -->
+          <div class="absolute top-1/2 left-8 transform -translate-y-1/2 w-16 h-16 bg-yellow-500 rounded-full flex items-center justify-center shadow-lg">
+            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12,2L13.09,8.26L22,9L17.5,13.74L18.18,22.5L12,19.77L5.82,22.5L6.5,13.74L2,9L10.91,8.26L12,2Z"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Connection Lines -->
+        <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-30" viewBox="0 0 400 400">
+          <defs>
+            <linearGradient id="connectionGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#0891b2;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+          <path d="M200,200 L200,100 M200,200 L300,200 M200,200 L200,300 M200,200 L100,200" 
+                stroke="url(#connectionGradient)" 
+                stroke-width="2" 
+                stroke-dasharray="5,5"
+                class="animate-dash"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Trust Indicators -->
+    <div class="scroll-reveal opacity-0 translate-y-8 transition-all duration-1000 ease-out delay-500 mt-20">
+      <p class="text-sm text-gray-500 mb-6">Trusted by innovative companies worldwide</p>
+      <div class="flex justify-center items-center gap-8 opacity-60">
+        <div class="text-2xl font-bold text-gray-400">TechCorp</div>
+        <div class="text-2xl font-bold text-gray-400">GreenTech</div>
+        <div class="text-2xl font-bold text-gray-400">EcoSolutions</div>
+        <div class="text-2xl font-bold text-gray-400">SmartApps</div>
+      </div>
+    </div>
+  </div>
+</section>
